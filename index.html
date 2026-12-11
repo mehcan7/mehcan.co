@@ -17,27 +17,27 @@
 </head>
 <body>
 
-  <nav class="navbar sticky-top">
+  <nav>
     <div class="container">
-      <span class="navbar-brand d-flex align-items-center gap-2">
+      <div class="logo">
         <img src="images/mehcan-icon-apple-gold.png" alt="" width="28" height="28">
-        <span>mehcan<span class="dot">.nl</span></span>
-      </span>
+        <span>mehcan<span class="gold">.nl</span></span>
+      </div>
     </div>
   </nav>
 
   <main>
 
     <!-- hero -->
-    <section class="hero">
+    <section>
       <div class="container">
         <div class="row g-5 align-items-center">
 
           <div class="col-lg-6">
             <p class="eyebrow">Software Developer student — MBO Utrecht</p>
-            <h1 class="hero-title">Mehmet Can Demirci</h1>
-            <p class="hero-role">Software Developer student</p>
-            <p class="hero-text">
+            <h1>Mehmet Can Demirci</h1>
+            <p class="role">Software Developer student</p>
+            <p>
               Ik ben Mehmet Can, tweedejaars Software Developer student aan MBO
               Utrecht. Op deze website laat ik zien wie ik ben en aan welke
               projecten ik tijdens mijn opleiding en daarbuiten heb gewerkt.
@@ -45,18 +45,12 @@
           </div>
 
           <div class="col-lg-6" aria-hidden="true">
-            <div class="codecard">
-              <div class="code-bar">
-                <span></span><span></span><span></span>
-                <p class="code-filename">index.html</p>
-              </div>
-<pre class="code-block"><code>&lt;div class="card"&gt;
+<pre class="box code"><code>&lt;div class="card"&gt;
   &lt;div class="card-body"&gt;
     &lt;h5&gt;Mehmet Can Demirci&lt;/h5&gt;
     &lt;p&gt;Software Developer student&lt;/p&gt;
   &lt;/div&gt;
 &lt;/div&gt;</code></pre>
-            </div>
           </div>
 
         </div>
@@ -64,18 +58,16 @@
     </section>
 
     <!-- over mij -->
-    <section id="over-mij" class="section">
+    <section id="over-mij">
       <div class="container">
 
-        <header class="section-intro">
-          <p class="eyebrow">Over mij</p>
-          <h2 class="section-intro-title">Student, en bezig met websites bouwen.</h2>
-        </header>
+        <p class="eyebrow">Over mij</p>
+        <h2>Student, en bezig met websites bouwen.</h2>
 
         <div class="row g-5">
 
-          <div class="col-lg-7">
-            <h3 class="about-heading">Hoe ik leer</h3>
+          <div class="col-md-6">
+            <h3>Hoe ik leer</h3>
             <p>
               Ik leer het beste door dingen zelf te maken. Wanneer ik iets nieuws
               tegenkom, probeer ik eerst te begrijpen hoe het werkt en daarna zelf
@@ -85,25 +77,31 @@
               wat het precies doet en vraag ik om uitleg, zodat ik het ook echt
               begrijp.
             </p>
+          </div>
 
-            <h3 class="about-heading">Webdevelopment</h3>
+          <div class="col-md-6">
+            <h3>Webdevelopment</h3>
             <p>
               De laatste tijd ben ik vooral bezig met websites. Ik vind het leuk
               om een idee om te zetten in een echte pagina die er goed uitziet en
               ook goed werkt. Ik werk veel met HTML, CSS en Bootstrap en probeer
               steeds beter te worden in het maken van responsive websites.
             </p>
+          </div>
 
-            <h3 class="about-heading">Eigen projecten</h3>
+          <div class="col-md-6">
+            <h3>Eigen projecten</h3>
             <p>
               Naast school vind ik het leuk om zelf projecten te bedenken en te
               bouwen. Hierdoor kan ik nieuwe dingen uitproberen en tegelijk
               oefenen met wat ik op school leer. Niet elk project wordt perfect,
               maar juist door dingen zelf te maken leer ik het meeste.
             </p>
+          </div>
 
-            <h3 class="about-heading">Waar ik naartoe wil</h3>
-            <p class="mb-0">
+          <div class="col-md-6">
+            <h3>Waar ik naartoe wil</h3>
+            <p>
               Ik ben nog bezig met ontdekken welke richting binnen software
               development het beste bij mij past. Tijdens mijn stage wil ik
               vooral ervaring opdoen, nieuwe dingen leren en meemaken hoe het is
@@ -112,34 +110,45 @@
             </p>
           </div>
 
-          <div class="col-lg-5">
-            <div class="panel">
-              <h2 class="panel-heading">Mijn skills</h2>
-              <ul class="feiten">
-                <li><span>HTML &amp; CSS</span></li>
-                <li><span>Bootstrap</span></li>
-                <li><span>Vue</span></li>
-                <li><span>React</span></li>
-                <li><span>SQL</span></li>
-                <li><span>PHP</span></li>
-                <li><span>Git</span></li>
-              </ul>
-              <p class="niveau mt-3 mb-0">
-                Dit zijn vaardigheden waar ik momenteel mee werk en waar ik mij
-                nog steeds in aan het ontwikkelen ben.
-              </p>
-            </div>
+        </div>
+      </div>
+    </section>
 
-            <div class="panel mt-4">
-              <h2 class="panel-heading">Soft skills</h2>
-              <ul class="feiten">
-                <li><span>IT-problemen oplossen</span></li>
-                <li><span>Werken met computers en software</span></li>
-                <li><span>Klantvriendelijk</span></li>
-                <li><span>Zelfstandig werken</span></li>
-                <li><span>Samenwerken</span></li>
-                <li><span>Leergierig</span></li>
-                <li><span>Scrum/DevOps</span></li>
+    <!-- skills -->
+    <section id="skills">
+      <div class="container">
+
+        <p class="eyebrow">Skills</p>
+        <h2>Waar ik mee werk.</h2>
+
+        <div class="row g-4">
+
+          <div class="col-md-6">
+            <div class="box h-100">
+              <h3>Hard skills</h3>
+              <ul>
+                <li>HTML &amp; CSS</li>
+                <li>Bootstrap</li>
+                <li>Vue</li>
+                <li>React</li>
+                <li>SQL</li>
+                <li>PHP</li>
+                <li>Git</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="box h-100">
+              <h3>Soft skills</h3>
+              <ul>
+                <li>IT-problemen oplossen</li>
+                <li>Werken met computers en software</li>
+                <li>Klantvriendelijk</li>
+                <li>Zelfstandig werken</li>
+                <li>Samenwerken</li>
+                <li>Leergierig</li>
+                <li>Scrum/DevOps</li>
               </ul>
             </div>
           </div>
@@ -149,26 +158,30 @@
     </section>
 
     <!-- projecten -->
-    <section id="projecten" class="section">
+    <section id="projecten">
       <div class="container">
 
-        <header class="section-intro">
-          <p class="eyebrow">Projecten</p>
-          <h2 class="section-intro-title">Waar ik aan gewerkt heb.</h2>
-        </header>
+        <p class="eyebrow">Projecten</p>
+        <h2>Waar ik aan gewerkt heb.</h2>
 
-        <div class="row g-4 justify-content-center">
-          <div class="col-md-8">
-            <div class="panel text-center">
-              <h3 class="panel-heading">Coming soon</h3>
-              <p class="mb-0">Mijn projecten komen hier binnenkort te staan.</p>
-            </div>
-          </div>
+        <div class="box text-center">
+          <h3>Coming soon</h3>
+          <p class="mb-0">Mijn projecten komen hier binnenkort te staan.</p>
         </div>
+
       </div>
     </section>
 
   </main>
+
+  <footer>
+    <div class="container">
+      <ul>
+        <li><a href="mailto:mehmetcandemirci448@gmail.com">mehmetcandemirci448@gmail.com</a></li>
+        <li><a href="tel:+31627240815">+31 6 2724 0815</a></li>
+      </ul>
+    </div>
+  </footer>
 
 </body>
 </html>
