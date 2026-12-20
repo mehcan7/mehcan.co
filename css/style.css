@@ -102,6 +102,30 @@ nav {
   border-top: none;
 }
 
+.project h3 {
+  font-size: 1.2rem;
+  color: #f1f1f3;
+  text-transform: none;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.box .tags li {
+  padding: 0.15rem 0.7rem;
+  border: 1px solid #26262d;
+  border-radius: 999px;
+  font-size: 0.85rem;
+}
+
+.credit {
+  font-size: 0.85rem;
+}
+
 .code {
   margin: 0;
   color: #9a9aa5;
